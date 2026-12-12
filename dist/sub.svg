@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="360" height="250">
+  <g fill="#ffbe19" stroke="#092641" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Bent observation pipe and its enamel bands. -->
+    <path d="M147 66V38c0-15 8-24 24-24h24v19h-21q-7 0-7 7v26Z"/>
+    <path fill="#f47415" stroke="none" d="M151 61V37q1-16 18-16h21v9h-17q-9 0-9 10v21Z"/>
+    <path stroke="#fff4a1" stroke-width="4" fill="none" d="M152 31q3-12 17-12h9"/>
+    <path fill="#092641" stroke-width="2" d="m148 44 18-6v9l-18 5Z"/>
+    <path fill="#e83c27" d="M185 13q9-5 23-5v30q-16 0-23-5Z"/>
+    <ellipse fill="#4bdfdd" cx="208" cy="23" rx="7" ry="15" stroke-width="5"/>
+    <path stroke="#fff8da" stroke-width="3" d="M208 15v5"/>
+    <path fill="#e55d13" d="M113 81q0-27 10-30 26-9 69-2 10 2 13 18Z"/>
+    <path fill="#ffd338" stroke="none" d="M119 70q0-14 9-17 18-5 40-3l-12 12Z"/>
+    <path fill="none" stroke="#fff4af" stroke-width="4" d="m128 57 13-2"/>
+
+    <!-- Swept tail, three-bladed screw and bronze drive shaft. -->
+    <path fill="#ef4533" d="M68 137 39 73q-5-14 9-14 43-1 75 41l-10 26Z"/>
+    <path fill="#b6272b" stroke="none" d="m55 103 45-21 18 18-41 29Z"/>
+    <path fill="none" stroke="#ff9962" stroke-width="5" d="M46 70q-3-9 22-1"/>
+    <path fill="#ffc86a" stroke="none" d="m47 84 32-10 8 5-37 12Z"/>
+    <path fill="#5194a5" d="M32 142h48v20H32Z"/>
+    <path stroke="#d4f9e9" stroke-width="4" d="M39 148h17"/>
+    <path fill="#ec8f27" d="M24 153Q5 140 7 118c1-16 22-24 28-6q4 12-4 38Zm10-2q21 7 21 32c-1 24-25 25-29 8-2-11 0-23 1-34Z"/>
+    <path stroke="none" fill="#ffde62" d="M20 144q-16-22-6-33 9-8 13 0-11 2-7 33Zm11 23q2 18 12 26-16 4-12-26Z"/>
+    <circle cx="29" cy="152" r="13" fill="#c7661c" stroke-width="5"/>
+    <circle cx="25" cy="149" r="5" fill="#fff08b" stroke="none"/>
+    <path fill="#ffb315" d="M56 132q0-9 9-9h18v58H65q-9 0-9-9Z"/>
+    <path fill="#e46221" d="M67 158v18" stroke-width="4"/>
+
+    <!-- A pair of landing runners, behind the pressure hull. -->
+    <path fill="#1e5970" d="m124 201 17 5-3 22h-25Zm139 3 14-10 16 31h-25Z"/>
+    <path fill="#fc7750" d="M102 225h188q10 0 17-10 6-8 12 1t-9 17q-8 5-24 5H102q-9-6 0-13Z"/>
+
+    <!-- Main hull. Lower colour bands follow the curve of the keel. -->
+    <path d="M65 151c0-52 61-93 145-93 80 0 123 33 123 90 0 50-49 78-128 78-72 0-140-29-140-75Z"/>
+    <g stroke="none">
+      <path fill="#ffdb32" d="M70 141q14-73 138-80 74-3 103 38-82-29-149 9-64 37-92 33Z"/>
+      <path fill="#fff083" d="M80 115q26-43 103-51c-31 3-61 21-74 43Z"/>
+      <path fill="#ff9218" d="M69 142q3 29 46 33c84 8 158-16 207-62 26 67-23 110-119 110-70 0-143-33-134-81Z"/>
+      <path fill="#dd4b1e" d="M73 170c40 36 189 53 256-21-4 46-47 74-124 74-54 0-112-20-132-53Z"/>
+      <path fill="#ffab1d" d="M126 208q72 17 140 2-66 25-140-2Z"/>
+      <path fill="#fff9c5" d="M98 98q17-20 47-24l-16 8q-19 14-31 16Z"/>
+      <path fill="#fff0a3" d="M261 68q33 4 48 25l-10-5q-12-11-38-20Z"/>
+    </g>
+    <path fill="none" stroke-width="4" d="M65 151c0-52 61-93 145-93 80 0 123 33 123 90 0 50-49 78-128 78-72 0-140-29-140-75Z"/>
+    <!-- The recessed cooling grille. -->
+    <g stroke-width="7" fill="none">
+      <path d="M90 121h20m-25 13h20m-20 13h18"/>
+    </g>
+    <path stroke-width="3" stroke="#ffef82" d="M90 127h14m-18 13h16m-16 13h15"/>
+    <g fill="#bd4a19" stroke-width="3">
+      <circle cx="134" cy="101" r="4"/><circle cx="123" cy="132" r="4"/><circle cx="124" cy="158" r="4"/>
+      <circle cx="302" cy="107" r="4"/><circle cx="306" cy="166" r="4"/>
+    </g>
+
+    <!-- Raised brass frame and thick bevelled glass. -->
+    <circle cx="219" cy="147" r="72" fill="#b4511e" stroke="none"/>
+    <circle cx="218" cy="140" r="70" fill="#e1882c"/>
+    <path fill="#ffd458" stroke="none" d="M155 162a67 67 0 0 1 124-49q15 46-44 75t-80-26Z"/>
+    <path stroke="#fff6ac" fill="none" stroke-width="4" d="M159 118a64 64 0 0 1 88-35"/>
+    <circle cx="218" cy="140" r="54" fill="#067e98" stroke-width="7"/>
+    <g fill="#0a304c" stroke="none">
+      <circle cx="218" cy="79" r="3.7"/><circle cx="261" cy="97" r="3.7"/>
+      <circle cx="279" cy="140" r="3.7"/><circle cx="261" cy="183" r="3.7"/>
+      <circle cx="218" cy="201" r="3.7"/><circle cx="175" cy="183" r="3.7"/>
+      <circle cx="157" cy="140" r="3.7"/><circle cx="175" cy="97" r="3.7"/>
+      <circle cx="218" cy="140" r="50" fill="#13b9bd"/>
+      <path fill="#064664" d="M168 140c4-27 30-37 52-26 18 9 21 37 46 41a50 50 0 0 1-98-15Z"/>
+      <path fill="#092e4b" d="M174 164q23-11 43-6 30 8 48-3-11 32-47 35-31-1-44-26Z"/>
+      <path fill="#55ebdb" d="M169 130a50 50 0 0 1 84-26q-32-11-60 10Z"/>
+      <path fill="#29d5c3" d="M198 185q41 10 68-37-2 21-20 33-23 15-48 4Z"/>
+      <path fill="#0b899c" d="M210 189q16-2 31-10-7 10-17 10Z"/>
+      <path fill="#70f2e8" d="m176 151 48-57 11 4-56 63Zm13 14 55-64 4 4-55 63Z" opacity=".38"/>
+      <ellipse cx="197" cy="112" rx="16" ry="8" transform="rotate(-40 197 112)" fill="#fffde2"/>
+      <circle cx="180" cy="134" r="5" fill="#fffde2"/>
+      <circle cx="243" cy="164" r="4" fill="#5adfd8"/>
+      <circle cx="251" cy="155" r="2.4" fill="#5adfd8"/>
+    </g>
+    <!-- Side plane and lamp at the bow. -->
+    <path fill="#e3422f" d="M79 208q-15-2-6-12l32-23q10-7 36-3 20 4 5 15-36 24-67 23Z"/>
+    <path fill="#a7232b" stroke="none" d="M77 204q31-4 69-28l-3 8q-33 22-66 20Z"/>
+    <path fill="none" stroke="#ff9b66" stroke-width="4" d="m91 191 18-13q6-4 21-3"/>
+    <path fill="#30546a" d="M311 129q0-17 12-20l13-2v43l-13-1q-12-2-12-20Z"/>
+    <path stroke="#7ab2b4" stroke-width="4" d="m320 119 8-3"/>
+    <ellipse cx="339" cy="128" rx="13" ry="23" fill="#ffe653" stroke-width="5"/>
+    <ellipse cx="343" cy="128" rx="7" ry="16" fill="#fffde0" stroke="none"/>
+  </g>
+</svg>

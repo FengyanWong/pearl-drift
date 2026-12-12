@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#061b30">
+  <title>Pearl Drift · A submarine adventure</title>
+  <link rel="icon" href="sub.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="engine.js"></script>
+  <script defer src="finds.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <header>
+    <h1><img src="sub.svg" alt="">Pearl Drift</h1>
+    <nav>
+      <a href="../../index.html" id="collection" hidden>Collection</a>
+      <button id="voyages"><span data-icon="compass"></span>Voyages</button>
+      <button id="sound" class="round" aria-label="Sound" aria-pressed="false"></button>
+      <button id="help" class="round" aria-label="How to play">?</button>
+    </nav>
+  </header>
+  <main>
+    <section class="ocean" aria-label="Underwater view">
+      <div id="water"></div>
+      <div class="pilot" aria-hidden="true">
+        <i></i><i></i><i></i><i></i>
+        <div class="light"></div>
+        <img src="sub.svg" alt="">
+      </div>
+      <div id="signal" aria-hidden="true"></div>
+      <div class="gauges">
+        <div><span data-icon="depth"></span><strong id="depth">0 m</strong></div>
+        <div><span data-icon="cargo"></span>Cargo <strong id="cargo">0</strong></div>
+      </div>
+      <div class="caption" role="status" aria-live="polite" aria-atomic="true">
+        <h2 id="headline"></h2><p id="hint"></p>
+      </div>
+    </section>
+    <div class="actions">
+      <button id="go"><span data-icon="down"></span><span id="goText">Dive deeper</span><kbd>D</kbd></button>
+      <button id="sonar"><span data-icon="scan"></span><span id="scanText">Sonar</span><kbd>S</kbd></button>
+      <button id="surface"><span data-icon="up"></span><span id="surfaceText">Surface</span><kbd>B</kbd></button>
+      <button id="left" class="choice" hidden></button>
+      <button id="right" class="choice" hidden></button>
+    </div>
+    <aside aria-label="Voyage">
+      <div class="ledger">
+        <div class="line"><h2 id="diveNumber"></h2><span id="mode"></span></div>
+        <div class="line total"><span>Banked</span><b><span data-icon="coin"></span><span id="bank">0</span></b></div>
+        <div id="log"></div>
+      </div>
+      <div class="watch">
+        <div class="line"><h3 id="riskLabel">Risk of repeat</h3><b id="risk"></b></div>
+        <div class="meter"><div id="level"></div></div>
+        <div id="seen"></div>
+        <p id="rule">See the same creature twice and lose this dive’s cargo.</p>
+      </div>
+    </aside>
+    <section class="trail" aria-label="Finds by depth">
+      <div class="line">
+        <h2>Dive log</h2>
+        <div id="values"></div>
+      </div>
+      <ol id="path"></ol>
+      <div class="line notes"><span>Double treasure from 60 m</span><span>+10 bonus at 100 m</span></div>
+    </section>
+  </main>
+  <footer><span id="record"></span><span id="saved"></span></footer>
+  <dialog aria-labelledby="dialogTitle"><section id="panel"></section></dialog>
+</body>
+</html>
